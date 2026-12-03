@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vértice Barbershop | Mais que um corte, uma experiência</title>
+  <meta name="description" content="Barbearia premium e contemporânea. Corte, barba, tratamentos capilares e produtos exclusivos com atendimento personalizado. Agende seu horário online.">
+  <meta name="theme-color" content="#0B0B0B">
+  <meta property="og:title" content="Vértice Barbershop">
+  <meta property="og:description" content="Mais que um corte, uma experiência. Agende seu horário.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="img/icone.png">
+  <link rel="apple-touch-icon" href="img/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sprite de ícones e monograma VR (desenhado em SVG a partir do ícone original) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="512" y2="412">
+        <stop offset="0" stop-color="#F3EEE6"/>
+        <stop offset=".35" stop-color="#C2B8AA"/>
+        <stop offset=".6" stop-color="#EAE3D8"/>
+        <stop offset="1" stop-color="#A39A8E"/>
+      </linearGradient>
+    </defs>
+    <symbol id="vr-mark" viewBox="0 96 512 320">
+      <polygon fill="url(#metal)" points="1,115 223,410 279,410 263,382 290,342 323,377 347,338 233,186 175,188 274,319 248,364 59,114"/>
+      <polygon fill="url(#metal)" points="174,101 208,147 440,148 457,170 458,186 439,210 306,212 454,410 509,410 396,257 398,253 463,253 502,206 501,150 459,101"/>
+    </symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+    <symbol id="i-beard" viewBox="0 0 24 24"><path d="M6.5 8.5C6.5 5.5 8.8 3.5 12 3.5s5.5 2 5.5 5v3.2c0 4.6-2.2 8.8-5.5 8.8s-5.5-4.200-5.500-8.800z"/><path d="M6.500 11.500c.9 1.600 2.800 2.300 5.500 2.300s4.600-.7 5.500-2.300"/><path d="M9.300 15.800c1.600-1 4.500-1 5.400 0"/><path d="M9.500 9.500h.01M14.500 9.500h.01"/></symbol>
+    <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M9.500 2.500h5v3h-5z"/><path d="M8 5.500h8v2.200a2 2 0 0 1 1.500 1.900v9.900a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2V9.600A2 2 0 0 1 8 7.700z"/><path d="M9 13h6"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r=".6" fill="currentColor"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(6.9 6.4) scale(.43)" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.600 2h-3.200v13.200a2.900 2.900 0 1 1-2.900-2.900c.3 0 .6 0 .9.100V9a6.100 6.100 0 1 0 5.200 6V8.700a7.600 7.600 0 0 0 4.400 1.400V6.900a4.400 4.400 0 0 1-4.400-4.400V2z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><polygon fill="currentColor" stroke="none" points="12,2.500 14.900,8.600 21.500,9.400 16.600,14 17.900,20.600 12,17.300 6.100,20.600 7.400,14 2.500,9.400 9.100,8.600"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="site-header" id="topo">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="Vértice Barbershop, ir para o início">
+        <svg class="brand__mark" aria-hidden="true"><use href="#vr-mark"/></svg>
+        <span class="brand__text">
+          <span class="brand__name">Vértice</span>
+          <span class="brand__sub">Barbershop</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <a class="btn btn--outline btn--sm spot" href="#agendamento">Agendar horário</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="img/Hero.png" alt="Homem barbudo de camisa preta em retrato com iluminação cinematográfica" width="1074" height="1194" fetchpriority="high">
+      </div>
+      <div class="hero__pattern" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title" data-rise style="--i:0">
+            Mais que um<br>corte, uma<br><span class="gold">experiência.</span>
+          </h1>
+          <p class="hero__sub" data-rise style="--i:1">Estilo, confiança e exclusividade em cada detalhe.</p>
+          <div class="hero__actions" data-rise style="--i:2">
+            <a class="btn btn--solid spot" href="#agendamento">Agendar horário</a>
+            <a class="btn btn--ghost" href="#servicos">Ver serviços e preços</a>
+          </div>
+          <a class="hero__proof" href="#avaliacoes" data-rise style="--i:3">
+            <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <span><strong>4,9</strong> em 312 avaliações de clientes</span>
+          </a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#sobre" aria-label="Rolar para a próxima seção">
+        <span>Scroll</span><i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section section--pattern" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about">
+        <div class="about__text">
+          <h2 class="section-title" id="sobre-title">Atitude e personalidade começam no detalhe</h2>
+          <p>A Vértice nasceu para o homem que valoriza a própria imagem e sabe que ela diz muito antes de qualquer palavra. Aqui, cada atendimento é pensado do início ao fim: da conversa sobre o seu estilo ao último acabamento.</p>
+          <p>Reunimos barbeiros experientes, técnica refinada e produtos selecionados em um ambiente exclusivo, onde você relaxa, é ouvido e sai com a confiança lá em cima.</p>
+          <a class="btn btn--outline spot" href="#agendamento">Reservar meu horário</a>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar">
+            <h3>Atendimento personalizado</h3>
+            <p>Cada corte parte de uma conversa sobre o seu estilo, o formato do rosto e a sua rotina.</p>
+          </li>
+          <li class="pillar">
+            <h3>Ambiente exclusivo</h3>
+            <p>Agenda organizada, sem fila e sem pressa, em um espaço pensado para você desacelerar.</p>
+          </li>
+          <li class="pillar">
+            <h3>Alta qualidade</h3>
+            <p>Técnica apurada, toalha quente, navalha e produtos premium em todas as etapas.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section section--marble" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="servicos-title">Serviços e preços</h2>
+          <p class="section-lead">Escolha o serviço e reserve em menos de um minuto. Valores e tempos de referência.</p>
+        </div>
+
+        <div class="services">
+          <article class="card spot" data-service="corte-premium" data-name="Corte Premium" data-price="85" data-duration="50">
+            <svg class="card__icon" aria-hidden="true"><use href="#i-scissors"/></svg>
+            <h3 class="card__title">Corte Premium</h3>
+            <p class="card__text">Consultoria de estilo, corte na tesoura ou máquina, lavagem e finalização com produtos premium.</p>
+            <p class="card__meta"><svg aria-hidden="true"><use href="#i-clock"/></svg>50 min</p>
+            <p class="card__price"><small>a partir de</small><span>R$ 85</span></p>
+            <a class="btn btn--outline btn--block" href="#agendamento" data-pick="corte-premium">Agendar este serviço</a>
+          </article>
+
+          <article class="card spot" data-service="barba-modelada" data-name="Barba Modelada" data-price="65" data-duration="40">
+            <svg class="card__icon" aria-hidden="true"><use href="#i-beard"/></svg>
+            <h3 class="card__title">Barba Modelada</h3>
+            <p class="card__text">Desenho preciso com navalha, toalha quente e hidratação para uma barba alinhada e macia.</p>
+            <p class="card__meta"><svg aria-hidden="true"><use href="#i-clock"/></svg>40 min</p>
+            <p class="card__price"><small>a partir de</small><span>R$ 65</span></p>
+            <a class="btn btn--outline btn--block" href="#agendamento" data-pick="barba-modelada">Agendar este serviço</a>
+          </article>
+
+          <article class="card spot" data-service="tratamentos-capilares" data-name="Tratamentos Capilares" data-price="120" data-duration="60">
+            <svg class="card__icon" aria-hidden="true"><use href="#i-bottle"/></svg>
+            <h3 class="card__title">Tratamentos Capilares</h3>
+            <p class="card__text">Limpeza profunda, hidratação e massagem no couro cabeludo para fios fortes e saudáveis.</p>
+            <p class="card__meta"><svg aria-hidden="true"><use href="#i-clock"/></svg>60 min</p>
+            <p class="card__price"><small>a partir de</small><span>R$ 120</span></p>
+            <a class="btn btn--outline btn--block" href="#agendamento" data-pick="tratamentos-capilares">Agendar este serviço</a>
+          </article>
+
+          <article class="card spot" data-service="produtos-exclusivos" data-name="Produtos Exclusivos" data-price="79" data-duration="20">
+            <svg class="card__icon" aria-hidden="true"><use href="#i-gem"/></svg>
+            <h3 class="card__title">Produtos Exclusivos</h3>
+            <p class="card__text">Consultoria com o seu barbeiro e kit de pomadas, óleos e balms selecionados para o dia a dia.</p>
+            <p class="card__meta"><svg aria-hidden="true"><use href="#i-clock"/></svg>20 min</p>
+            <p class="card__price"><small>a partir de</small><span>R$ 79</span></p>
+            <a class="btn btn--outline btn--block" href="#agendamento" data-pick="produtos-exclusivos">Agendar este serviço</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AGENDAMENTO ============ -->
+    <section class="section section--pattern" id="agendamento" aria-labelledby="agenda-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="agenda-title">Agendamento online</h2>
+          <p class="section-lead">Monte o seu horário. Ao confirmar, enviamos tudo pronto para o nosso WhatsApp e a equipe responde com a confirmação.</p>
+        </div>
+
+        <div class="booking">
+          <form class="booking__form" id="booking-form" novalidate>
+
+            <fieldset class="step">
+              <legend><b>1</b> Serviço</legend>
+              <div class="choices choices--service" id="service-options"></div>
+              <p class="field-error" id="err-service" role="alert"></p>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><b>2</b> Barbeiro</legend>
+              <div class="choices choices--barber">
+                <label class="choice">
+                  <input type="radio" name="barber" value="Sem preferência" checked>
+                  <span class="choice__body"><span class="choice__name">Sem preferência</span><span class="choice__hint">Primeiro disponível</span></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="barber" value="Rafael Monteiro">
+                  <span class="choice__body"><span class="choice__name">Rafael Monteiro</span><span class="choice__hint">Corte e barba</span></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="barber" value="Lucas Andrade">
+                  <span class="choice__body"><span class="choice__name">Lucas Andrade</span><span class="choice__hint">Barba e navalha</span></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="barber" value="Thiago Veloso">
+                  <span class="choice__body"><span class="choice__name">Thiago Veloso</span><span class="choice__hint">Cortes modernos</span></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><b>3</b> Data</legend>
+              <div class="days" id="day-options" role="radiogroup" aria-label="Datas disponíveis"></div>
+              <p class="field-error" id="err-date" role="alert"></p>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><b>4</b> Horário</legend>
+              <p class="hint" id="slots-hint">Escolha uma data para ver os horários.</p>
+              <div class="slots" id="slot-options" role="radiogroup" aria-label="Horários disponíveis"></div>
+              <p class="field-error" id="err-time" role="alert"></p>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><b>5</b> Seus dados</legend>
+              <div class="fields">
+                <div class="field">
+                  <label for="f-name">Nome</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required>
+                  <p class="field-error" id="err-name" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="f-phone">WhatsApp</label>
+                  <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 99999-9999" required>
+                  <p class="field-error" id="err-phone" role="alert"></p>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+
+          <aside class="summary card-surface" aria-live="polite">
+            <h3 class="summary__title">Resumo do agendamento</h3>
+            <dl class="summary__list">
+              <div><dt>Serviço</dt><dd id="s-service">Selecione</dd></div>
+              <div><dt>Barbeiro</dt><dd id="s-barber">Sem preferência</dd></div>
+              <div><dt>Data</dt><dd id="s-date">Selecione</dd></div>
+              <div><dt>Horário</dt><dd id="s-time">Selecione</dd></div>
+              <div><dt>Duração</dt><dd id="s-duration">-</dd></div>
+            </dl>
+            <p class="summary__total"><span>Valor</span><strong id="s-price">-</strong></p>
+            <button class="btn btn--solid btn--block spot" type="submit" form="booking-form">Confirmar pelo WhatsApp</button>
+            <p class="summary__note">Você será direcionado ao WhatsApp com a mensagem pronta. O horário fica reservado após a nossa confirmação.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="section section--marble" id="avaliacoes" aria-labelledby="aval-title">
+      <div class="container">
+        <div class="reviews-head">
+          <div>
+            <h2 class="section-title" id="aval-title">Quem vem, volta</h2>
+            <p class="section-lead">Avaliações de clientes que viveram a experiência Vértice.</p>
+          </div>
+          <div class="rating" aria-label="Nota média 4,9 de 5, com 312 avaliações">
+            <strong>4,9</strong>
+            <div>
+              <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <small>312 avaliações</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews" tabindex="0" aria-label="Depoimentos de clientes">
+          <article class="review">
+            <header><span class="avatar" aria-hidden="true">C</span><div><h3>Carlos M.</h3><small>há 2 semanas</small></div></header>
+            <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <p>Melhor barbearia que já frequentei. Atendimento impecável, o Rafael entendeu exatamente o que eu queria e o ambiente é de outro nível.</p>
+          </article>
+          <article class="review">
+            <header><span class="avatar" aria-hidden="true">B</span><div><h3>Bruno S.</h3><small>há 1 mês</small></div></header>
+            <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <p>Fiz o corte premium com a barba modelada. Toalha quente, navalha e acabamento perfeito. Já deixei a próxima visita agendada.</p>
+          </article>
+          <article class="review">
+            <header><span class="avatar" aria-hidden="true">E</span><div><h3>Eduardo L.</h3><small>há 1 mês</small></div></header>
+            <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <p>Pontualidade e capricho do começo ao fim. Saí de lá com a confiança lá em cima e com o visual exatamente como pedi.</p>
+          </article>
+          <article class="review">
+            <header><span class="avatar" aria-hidden="true">F</span><div><h3>Felipe R.</h3><small>há 2 meses</small></div></header>
+            <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <p>O tratamento capilar fez diferença real nos meus fios. Equipe atenciosa e um ambiente tranquilo, que dá vontade de ficar.</p>
+          </article>
+          <article class="review">
+            <header><span class="avatar" aria-hidden="true">A</span><div><h3>André T.</h3><small>há 3 meses</small></div></header>
+            <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <p>Agendei pelo site em um minuto e fui atendido no horário combinado. Padrão de barbearia premium de verdade.</p>
+          </article>
+          <article class="review">
+            <header><span class="avatar" aria-hidden="true">M</span><div><h3>Marcos P.</h3><small>há 3 meses</small></div></header>
+            <span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <p>Ambiente sofisticado sem ser pretensioso. O Lucas tem mão de mestre na barba e ainda me indicou o produto certo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO E HORÁRIOS ============ -->
+    <section class="section" id="contato" aria-labelledby="local-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="local-title">Localização e horários</h2>
+        </div>
+
+        <div class="location">
+          <div class="location__info">
+            <p class="open-status" data-open-status hidden></p>
+
+            <ul class="contact-list">
+              <li>
+                <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                <address>Rua Augusta, 1234 &ndash; Consolação<br>São Paulo &ndash; SP, 01304-001</address>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-phone"/></svg>
+                <a href="https://wa.me/5511999999999" data-whatsapp>(11) 99999-9999</a>
+              </li>
+            </ul>
+
+            <table class="hours" id="hours-table">
+              <caption class="sr-only">Horários de funcionamento</caption>
+              <tbody>
+                <tr data-days="1,2,3,4,5"><th scope="row">Segunda a sexta</th><td>09:00 &ndash; 20:00</td></tr>
+                <tr data-days="6"><th scope="row">Sábado</th><td>09:00 &ndash; 18:00</td></tr>
+                <tr data-days="0"><th scope="row">Domingo</th><td>Fechado</td></tr>
+              </tbody>
+            </table>
+
+            <div class="location__actions">
+              <a class="btn btn--solid spot" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Augusta,+1234,+S%C3%A3o+Paulo,+SP" target="_blank" rel="noopener">Como chegar</a>
+              <a class="btn btn--outline spot" href="#agendamento">Agendar horário</a>
+            </div>
+          </div>
+
+          <div class="map">
+            <iframe title="Mapa com a localização da Vértice Barbershop" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Rua+Augusta,+1234,+S%C3%A3o+Paulo,+SP&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--stack" href="#inicio" aria-label="Vértice Barbershop, voltar ao topo">
+          <svg class="brand__mark" aria-hidden="true"><use href="#vr-mark"/></svg>
+          <span class="brand__text">
+            <span class="brand__name">Vértice</span>
+            <span class="brand__sub">Barbershop</span>
+          </span>
+        </a>
+        <p>Mais que um corte, uma experiência.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Links rápidos">
+        <h3>Links rápidos</h3>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#agendamento">Agendar horário</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h3>Siga a Vértice</h3>
+        <ul class="social">
+          <li><a href="https://instagram.com/verticebarbershop" target="_blank" rel="noopener" aria-label="Instagram da Vértice"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="https://wa.me/5511999999999" data-whatsapp target="_blank" rel="noopener" aria-label="WhatsApp da Vértice"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
+          <li><a href="https://tiktok.com/@verticebarbershop" target="_blank" rel="noopener" aria-label="TikTok da Vértice"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__legal">
+      <p>&copy; <span id="year">2026</span> Vértice Barbershop. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5511999999999" data-whatsapp data-wa-text="Olá! Vim pelo site da Vértice Barbershop e gostaria de mais informações." target="_blank" rel="noopener" aria-label="Falar com a Vértice no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
